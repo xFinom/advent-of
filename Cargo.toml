@@ -1,0 +1,17 @@
+[workspace]
+resolver = "3"
+members = [
+    "advent-of-code/*",
+    "advent-of-rust/*",
+]
+
+[workspace.package]
+edition = "2024"
+version = "0.1.0"
+publish = false
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+pedantic = "warn"
